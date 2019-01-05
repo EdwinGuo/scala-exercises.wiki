@@ -5,5 +5,5 @@ This is a getting started guide for well adopted data engineering tools
 * Kafka
 * Kafka - Advanced
 * Kinesis
-* Camus
+* confluent connect
 * Secor
